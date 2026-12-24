@@ -1,13 +1,16 @@
 # Publications shown on the home page.
 # To add a paper, copy an entry, paste it at the TOP of the "articles" list,
 # and edit the fields. Leave out any field you don't have (e.g. volume, pages, doi).
+# For an accepted paper not yet out, add "forthcoming: true" to show "(Forthcoming)"
+# after the journal; delete that line once it is published.
 # "Enrijeta Shino" is bolded automatically in the author list.
 
 articles:
-  - year: Forthcoming
+  - year: 2027
     authors: Joseph A. Coll, Enrijeta Shino, and Sean Freeder
     title: "Race, Resentment, and Perceptions of Electoral Integrity in the United States"
     journal: Journal of Race, Ethnicity, and Politics
+    forthcoming: true
 
   - year: 2026
     authors: Joseph A. Coll, Enrijeta Shino, and Daniel A. Smith
