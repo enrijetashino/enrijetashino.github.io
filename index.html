@@ -17,7 +17,7 @@ bio: |
   The Wall Street Journal, USA Today, Vox, Newsweek, and NPR.
 
 cv: /assets/cv_eshino.pdf
-photo: /assets/photo.jpg
+photo: /assets/enrijeta-shino.jpg
 
 # Old page addresses that now point here
 redirect_from:
@@ -34,12 +34,107 @@ redirect_from:
   <meta name="description" content="{{ site.description }}">
   <link rel="canonical" href="{{ site.url }}/">
 
+  <meta name="author" content="Enrijeta Shino">
+
   <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="{{ site.title }}">
   <meta property="og:title" content="{{ site.title }}">
   <meta property="og:description" content="{{ site.description }}">
   <meta property="og:url" content="{{ site.url }}/">
   <meta property="og:image" content="{{ site.url }}{{ page.photo }}">
+  <meta property="og:image:width" content="720">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="Portrait of Enrijeta Shino">
+  <meta property="profile:first_name" content="Enrijeta">
+  <meta property="profile:last_name" content="Shino">
   <meta name="twitter:card" content="summary">
+  <meta name="twitter:site" content="@enrijetashino">
+  <meta name="twitter:title" content="{{ site.title }}">
+  <meta name="twitter:description" content="{{ site.description }}">
+  <meta name="twitter:image" content="{{ site.url }}{{ page.photo }}">
+
+  <!-- Structured data: tells search engines who this page is about and which
+       profiles elsewhere belong to the same person. Keep it in step with the page. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "@id": "{{ site.url }}/#profilepage",
+    "url": "{{ site.url }}/",
+    "name": {{ site.title | jsonify }},
+    "dateModified": "{{ site.time | date_to_xmlschema }}",
+    "mainEntity": {
+      "@type": "Person",
+      "@id": "{{ site.url }}/#person",
+      "name": "Enrijeta Shino",
+      "givenName": "Enrijeta",
+      "familyName": "Shino",
+      "honorificSuffix": "Ph.D.",
+      "jobTitle": "Assistant Professor of Political Science",
+      "description": {{ site.description | jsonify }},
+      "url": "{{ site.url }}/",
+      "email": "mailto:{{ site.email }}",
+      "image": {
+        "@type": "ImageObject",
+        "url": "{{ site.url }}{{ page.photo }}",
+        "width": 720,
+        "height": 900,
+        "caption": "Enrijeta Shino"
+      },
+      "worksFor": {
+        "@type": "CollegeOrUniversity",
+        "name": "The University of Alabama",
+        "url": "https://www.ua.edu/",
+        "sameAs": "https://en.wikipedia.org/wiki/University_of_Alabama"
+      },
+      "affiliation": [
+        {
+          "@type": "Organization",
+          "name": "Department of Political Science, The University of Alabama",
+          "url": "https://psc.ua.edu/"
+        },
+        {
+          "@type": "Organization",
+          "name": "Institute for Social Science Research, The University of Alabama",
+          "url": "https://issr.ua.edu/"
+        }
+      ],
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "University of Florida",
+          "sameAs": "https://en.wikipedia.org/wiki/University_of_Florida"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "University of Texas at Arlington",
+          "sameAs": "https://en.wikipedia.org/wiki/University_of_Texas_at_Arlington"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "University of New York Tirana"
+        }
+      ],
+      "knowsAbout": [
+        "Elections",
+        "Voting behavior",
+        "Public opinion",
+        "Political methodology",
+        "Election administration",
+        "Voting by mail"
+      ],
+      "sameAs": [
+        "{{ site.scholar }}",
+        "https://psc.ua.edu/people/enrijeta-shino/",
+        "https://scholars.proquest.com/gallery/ua/profiles/C60E16E0AD1F11ED9D0002D87777471E",
+        "https://www.webofscience.com/wos/author/rid/ABF-1128-2021",
+        "{{ site.github }}",
+        "{{ site.twitter }}",
+        "https://x.com/enrijetashino"
+      ]
+    }
+  }
+  </script>
 
   <!-- Explicit blank icon: no tab icon, and it overrides any old cached favicon. -->
   <link rel="icon" href="data:,">

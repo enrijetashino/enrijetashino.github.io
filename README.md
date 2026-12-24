@@ -31,7 +31,16 @@ always opens the latest version.
 the `articles` list, and edit it. Only `year`, `authors`, `title` and `journal` are
 required; `volume`, `pages` and `doi` are optional. Your name is bolded automatically.
 
-**New photo.** Replace `assets/photo.jpg` (portrait shape, about 720 x 900 pixels,
+**New photo.** Replace `assets/enrijeta-shino.jpg` (portrait shape, about 720 x 900 pixels,
 under 200 KB).
 
 Edits made on github.com go live about a minute after you commit them.
+
+## Search engines
+
+The page carries structured data (the `application/ld+json` block in `index.html`)
+that tells Google who the page is about and which other profiles are hers: Google
+Scholar, the UA department page, Scholars@UA, Web of Science, GitHub and X. If her
+title, affiliation or profiles change, update that block too, so it matches the page.
+`robots.txt` points search engines to the sitemap, which GitHub Pages builds automatically.
+
